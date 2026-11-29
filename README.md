@@ -6,7 +6,7 @@ Designed to make gameplay customization, world exploration, debugging, and exper
 
 The project is actively maintained with new features, community contributions, bug fixes, and emulator compatibility improvements.
 
-**Current version: v1.3.0 — The Wayback Update**
+**Current version: Zelda OOT Remake Cheat GUI V1.3.3 - longshot beta test**
 
 ## Downloads & Resources
 
