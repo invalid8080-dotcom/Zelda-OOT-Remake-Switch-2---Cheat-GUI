@@ -1,8 +1,8 @@
 
 # Zelda OOT Remake Switch 2 — Cheat GUI
 
+<img width="640" height="447" alt="Cheat_GUI_v1 3 4_small" src="https://github.com/user-attachments/assets/6143f796-7818-4bd0-a355-4d127ed01b6c" />
 
-<img width="1845" height="1288" alt="Cheat_GUI_v1 3 4" src="https://github.com/user-attachments/assets/58278aec-5887-45f7-9f6d-928648bb2def" />
 
 
 An independently developed desktop Cheat GUI for Zelda OOT Remake on Switch 2 emulators, created and maintained by **a_cow_says**.
