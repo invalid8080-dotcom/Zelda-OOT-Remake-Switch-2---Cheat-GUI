@@ -1,4 +1,3 @@
-
 # Zelda OOT Remake Switch 2 — Cheat GUI
 
 <img width="640" height="447" alt="Cheat_GUI_v1 3 4_small" src="https://github.com/user-attachments/assets/6143f796-7818-4bd0-a355-4d127ed01b6c" />
@@ -11,7 +10,7 @@ Designed to make gameplay customization, world exploration, debugging, and exper
 
 The project is actively maintained with new features, community contributions, bug fixes, and emulator compatibility improvements.
 
-**Current version: Zelda OOT Remake Cheat GUI V1.3.3 - longshot beta test**
+**Current version: Zelda OOT Remake Cheat GUI v1.3.13**
 
 ## Downloads & Resources
 
@@ -39,12 +38,7 @@ Whether you're setting up the GUI for the first time or exploring its more advan
 
 A look at the Cheat GUI and its available features throughout development.
 
-<img width="1308" height="791" alt="Zelda_OOT_Remake_Cheat_GUI_6d5BFevtIn" src="https://github.com/user-attachments/assets/f947ee4e-7d1b-43da-8e6b-bae06355b7fd" />
-<img width="1308" height="791" alt="Zelda_OOT_Remake_Cheat_GUI_T1Kdq18suI" src="https://github.com/user-attachments/assets/7daa4ca9-6ebb-4847-8b0f-4502a7024b1a" />
-<img width="1308" height="791" alt="Zelda_OOT_Remake_Cheat_GUI_1lCJV32rfb" src="https://github.com/user-attachments/assets/ed0faef2-2c5c-479b-aa6e-e94b8e8b0de1" />
-<img width="1308" height="791" alt="Zelda_OOT_Remake_Cheat_GUI_LAWr0CgmIt" src="https://github.com/user-attachments/assets/87076822-b92d-444f-b10b-dcac7c6ae322" />
-
-
+waiting for upload
 
 
 
@@ -72,6 +66,8 @@ Manage supported inventory items and equipment directly through the desktop GUI.
 - Consumable item quantities.
 - Bottle inventory controls.
 - Equipment customization.
+- **Use Equipment at Any Age** and **Link Age** on supported game builds.
+- **Inf Hover Boots** with adjustable float duration, duration after a jump, and hover acceleration.
 - Quest item management.
 
 Feature availability depends on the connected game build and individual implementation status.
@@ -82,12 +78,23 @@ Explore the game beyond its normal gameplay boundaries using dedicated explorati
 
 - Free Camera.
 - Boundary Breaker FPV Drone.
+- **Hide HUD** during normal gameplay, Free Camera, or FPV Drone. On game build **E0F3CCFA**, it also hides NPC dialogue and its controls, Epona’s HUD, and the **Whoa / Go / Dismount** prompts.
 - Location warping.
 - Save and revisit locations.
 - Dedicated World Exploration interface.
 - Experimental world-related controls.
 
 Certain exploration features require specific game builds.
+
+### Epona
+
+Find these controls under **Player → Horse** on supported builds.
+
+- **Epona Speedometer** shows your live riding speed in m/s.
+- **Epona Tuning** adjusts movement speed for Walk, Trotting, Running, and Carrot Boosting.
+- **Infinite Carrots** prevents boosts from consuming carrots.
+- **Ride Anywhere** lifts riding restrictions across 48 maps wherever Epona is already present.
+- **Epona Water Recovery** helps mounted Epona retreat from deep water. **Cucco Companion** adds a follower that can ride behind Adult Link in supported areas.
 
 ### Mini Games
 
@@ -97,6 +104,7 @@ A dedicated section for modifying and experimenting with supported mini-game mec
 - Adjustable fish escape thresholds.
 - Fish Length customization.
 - Fishing record management.
+- **Unbreakable Line** toggle and live **Lure Interest**, **Reeling Strength**, and **Fish Fatigue** controls.
 - Young and Adult Link fishing warps.
 - Research tiles for additional mini-game mechanics.
 
@@ -177,8 +185,11 @@ The Cheat GUI supports compatible Switch 2 emulator forks through its emulator p
 
 ### Tested Emulators
 
-- [Lichii nx2 — Build 410](https://github.com/zortos293/Lichii/releases/tag/build-410)
-- [Fritchii — v6.5](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v6.5)
+- [Lichii nx2 build 596 (bacd3ee)](https://github.com/zortos293/Lichii/releases/tag/build-596) — **81.7%** (94 of 115 cheat tiles)
+- [Fritchii v6.5](https://github.com/Frizti/Fritchii/releases/tag/fritchii-v6.5) — **81.7%** (94 of 115 cheat tiles)
+- [Longshot v3.2.0](https://git.magicbean.dev/MagicBeanDev/Longshot) — **32.2%** (37 of 115 cheat tiles)
+
+Percentages measure cheat availability in v1.3.13 against the same 115-tile catalog. Unimplemented, unsupported, and experimental-only tiles count toward the total. A tile with multiple choices counts once if at least one choice is available. Lichii and Fritchii share the same implementation for game build **E0F3CCFA**.
 
 Other compatible emulator forks may also work.
 
@@ -273,7 +284,9 @@ If you discover a new memory address, gameplay mechanic, compatible emulator bui
 
 ### Reporting Issues
 
-When reporting an issue, please include:
+Use **Chat with DEV** to create a report or reply to a developer. In-chat media previews let you open an attachment, right-click to save it, or drag it out to copy it. You can also file an issue or feature request on GitHub.
+
+When reporting an issue, please include whatever details you have:
 
 - Cheat GUI version.
 - Emulator name and build.
